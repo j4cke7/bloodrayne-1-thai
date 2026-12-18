@@ -2,8 +2,8 @@
 
 <h1 align="center">BloodRayne: Terminal Cut ภาษาไทย | Thai Mod</h1>
 
-<p align="center">ม็อดแปลไทยจากแฟนเกม เปลี่ยนภาษาอังกฤษในเกมเป็นภาษาไทย พร้อมซับไตเติลบทสนทนาระหว่างเล่น ถอนม็อดแล้วกลับเป็นภาษาอังกฤษเหมือนเดิม<br>
-<sub>Fan-made Thai translation mod for BloodRayne: Terminal Cut on Steam (Windows). It replaces the game's English text with Thai, adds subtitles to in-game conversations, and uninstalling brings the English back.</sub></p>
+<p align="center">ม็อดแปลไทยจากแฟนเกม เปลี่ยนภาษาอังกฤษในเกมเป็นภาษาไทย พร้อมซับไตเติลบทสนทนาระหว่างเล่นและวิดีโอที่มีเสียงพูด ถอนม็อดแล้วกลับเป็นภาษาอังกฤษเหมือนเดิม<br>
+<sub>Fan-made Thai translation mod for BloodRayne: Terminal Cut on Steam (Windows). It replaces the game's English text with Thai, adds subtitles to in-game conversations and to the movies with speech, and uninstalling brings the English back.</sub></p>
 
 <h2 align="center"><a href="https://github.com/j4cke7/bloodrayne-1-thai/releases/download/v1.0.0-build9872371/BloodRayne-1-Thai-build9872371-v1.0.0.zip">⬇️ ดาวน์โหลดม็อด (.zip, 123 KiB)</a></h2>
 
@@ -49,7 +49,7 @@
 <summary><b>ตรวจไฟล์และสัญญาอนุญาต</b></summary>
 
 - ตัวติดตั้งเป็นสคริปต์ PowerShell ที่อ่านได้: [Patch.ps1](source/Patch.ps1)
-- SHA-256 ของ ZIP: `e6749ee56d185b5f8dedd167d8ae070f4f8d035b27dd1b161f727ea598b401b7`
+- SHA-256 ของ ZIP: `9f86c3ead29042dd62cfceec1eddadf275ceac8acfdbc3490b49334e95dda1c1`
 - [สัญญาอนุญาตฟอนต์](licenses/): Noto Serif Thai ใช้ SIL OFL 1.1 วาดเป็นตัวอักษรในฟอนต์ของเกม
 
 </details>
